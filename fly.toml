@@ -11,7 +11,7 @@ primary_region = "bos"
 [env]
   PORT = "8080"
   DATABASE_SSL=1
-  INTERCODE_CALLBACK_URL="https://neilhosting.net/oauth_callback"
+  INTERCODE_CALLBACK_URL="https://furniture.interconlarp.org/oauth_callback"
   INTERCODE_GRAPHQL_URL="https://y.interconlarp.org/graphql"
   INTERCODE_TOKEN_URL="https://y.interconlarp.org/oauth/token"
   INTERCODE_URL="https://neilhosting.net/oauth/authorize"
